@@ -1,0 +1,27 @@
+:root {
+  --bg: #f9f6f0;
+  --surface: #ffffff;
+  --ink: #242320;
+  --muted: #6b675e;
+  --accent: #2c6e49;
+  --border: #e5dfd3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.topbar {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 20px 12px;
+}
+
+.topbar h1 { margin: 0 0 4px; font-size: 1.7rem; }
+.topbar p { margin: 0; color: var(--muted); }
