@@ -17,11 +17,51 @@ body {
   line-height: 1.5;
 }
 
-.topbar {
+.topbar, .controls, #app {
   max-width: 900px;
   margin: 0 auto;
-  padding: 28px 20px 12px;
+  padding: 0 20px;
 }
 
+.topbar { padding-top: 28px; padding-bottom: 14px; }
 .topbar h1 { margin: 0 0 4px; font-size: 1.7rem; }
 .topbar p { margin: 0; color: var(--muted); }
+
+#app {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  padding-top: 16px;
+  padding-bottom: 40px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  transition: transform 0.15s ease;
+}
+
+.card:hover { transform: translateY(-2px); }
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.tag {
+  background: #edf4ef;
+  color: var(--accent);
+  padding: 2px 8px;
+  border-radius: 99px;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.72rem;
+}
+
+.card h2 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0 0 10px; font-size: 0.92rem; color: var(--muted); }
