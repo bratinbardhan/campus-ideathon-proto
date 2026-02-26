@@ -11,6 +11,17 @@
     <h1>Campus Board</h1>
     <p>Events, deadlines, and shared study links in one place.</p>
   </header>
+  <section class="controls">
+    <input id="searchInput" type="search" placeholder="Search notices or venues..." />
+    <div class="filters" id="filterBar">
+      <button data-cat="all" class="active">All</button>
+      <button data-cat="event">Events</button>
+      <button data-cat="academic">Academic</button>
+      <button data-cat="club">Clubs</button>
+      <button data-cat="resource">Resources</button>
+      <button data-cat="saved">Saved</button>
+    </div>
+  </section>
   <main id="app"></main>
   <script src="data.js"></script>
   <script src="app.js"></script>
