@@ -14,17 +14,19 @@ function toggleSave(id) {
 
 function getFiltered() {
   const q = searchInput.value.trim().toLowerCase();
-  return ITEMS.filter(item => {
-    const matchCat =
-      activeCat === "all" ||
-      (activeCat === "saved" && savedIds.has(item.id)) ||
-      item.category === activeCat;
-    const matchQuery = !q ||
-      item.title.toLowerCase().includes(q) ||
-      item.note.toLowerCase().includes(q) ||
-      item.venue.toLowerCase().includes(q);
-    return matchCat && matchQuery;
-  });
+  return ITEMS
+    .filter(item => {
+      const matchCat =
+        activeCat === "all" ||
+        (activeCat === "saved" && savedIds.has(item.id)) ||
+        item.category === activeCat;
+      const matchQuery = !q ||
+        item.title.toLowerCase().includes(q) ||
+        item.note.toLowerCase().includes(q) ||
+        item.venue.toLowerCase().includes(q);
+      return matchCat && matchQuery;
+    })
+    .sort((a, b) => a.date.localeCompare(b.date));
 }
 
 function render() {
