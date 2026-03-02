@@ -30,5 +30,21 @@ const ITEMS = [
     date: "2026-03-04",
     venue: "Shared Drive",
     note: "Compiled 2021-2025 semester papers."
+  },
+  {
+    id: "ev-5",
+    title: "Algorithm Design Reading Notes",
+    category: "resource",
+    date: "2026-03-07",
+    venue: "Library Portal",
+    note: "Greedy vs DP comparison notes for mid-sem prep."
+  },
+  {
+    id: "ev-6",
+    title: "Open Source Contributor Meetup",
+    category: "club",
+    date: "2026-03-14",
+    venue: "Innovation Cell",
+    note: "First PR walkthrough and issue triage practice."
   }
 ];
