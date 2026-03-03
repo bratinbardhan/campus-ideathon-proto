@@ -3,7 +3,12 @@ const searchInput = document.getElementById("searchInput");
 const filterBar = document.getElementById("filterBar");
 
 let activeCat = "all";
-let savedIds = new Set(JSON.parse(localStorage.getItem("campus_saved") || "[]"));
+let savedIds = new Set();
+try {
+  savedIds = new Set(JSON.parse(localStorage.getItem("campus_saved") || "[]"));
+} catch {
+  savedIds = new Set();
+}
 
 function toggleSave(id) {
   if (savedIds.has(id)) savedIds.delete(id);
